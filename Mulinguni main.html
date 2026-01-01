@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mulunguni Secondary School | Rise, Learn, Lead</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root{
+    --primary:#0b5394;
+    --secondary:#073763;
+    --light:#f4f6f9;
+    --dark:#222;
+}
+
+*{box-sizing:border-box;scroll-behavior:smooth;}
+
+body{
+    margin:0;
+    font-family:Segoe UI, Arial, sans-serif;
+    background:var(--light);
+    color:var(--dark);
+    line-height:1.7;
+}
+
+/* HEADER */
+header{
+    background:linear-gradient(rgba(11,83,148,.9),rgba(7,55,99,.9)),
+               url('https://via.placeholder.com/1200x500') center/cover;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+header img{
+    width:110px;
+    margin-bottom:10px;
+}
+
+header h1{
+    margin:10px 0 5px;
+    font-size:36px;
+}
+
+header p{
+    font-size:18px;
+}
+
+/* NAV */
+nav{
+    background:var(--secondary);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav ul{
+    margin:0;
+    padding:0;
+    list-style:none;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+nav li{
+    margin:5px 10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+}
+
+nav a:hover{color:#ffd966;}
+
+/* SECTIONS */
+section{
+    padding:50px 20px;
+    max-width:1200px;
+    margin:auto;
+}
+
+section h2{
+    color:var(--primary);
+    margin-bottom:20px;
+    border-bottom:3px solid var(--primary);
+    display:inline-block;
+    padding-bottom:5px;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:20px;
+}
+
+/* CARD */
+.card{
+    background:white;
+    padding:20px;
+    border-radius:8px;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+/* NOTICE */
+.notice{
+    background:#fff3cd;
+    border-left:6px solid #ffc107;
+    padding:15px;
+}
+
+/* LIST */
+ul{padding-left:20px;}
+
+/* GALLERY */
+.gallery img{
+    width:100%;
+    border-radius:8px;
+}
+
+/* FORM */
+form input, form select, form textarea{
+    width:100%;
+    padding:12px;
+    margin:8px 0;
+}
+
+form button{
+    background:var(--primary);
+    color:white;
+    padding:14px;
+    border:none;
+    width:100%;
+    font-size:16px;
+    cursor:pointer;
+}
+
+form button:hover{background:var(--secondary);}
+
+/* FOOTER */
+footer{
+    background:var(--secondary);
+    color:white;
+    padding:40px 20px;
+}
+
+footer .grid{gap:30px;}
+
+footer a{color:#ffd966;text-decoration:none;}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="Read.jpg" alt="Mulunguni Secondary School Logo">
+    <h1>MULUNGUNI SECONDARY SCHOOL</h1>
+    <p><strong>Motto:</strong> Rise • Learn • Lead</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#academics">Academics</a></li>
+<li><a href="#life">Student Life</a></li>
+<li><a href="#administration">Administration</a></li>
+<li><a href="#admissions">Admissions</a></li>
+<li><a href="#resources">Resources</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section class="notice">
+    📢 <strong>Notice:</strong> Grade 10 2026, reporting dates will be announced soon.
+</section>
+
+<section id="about">
+<h2>About Us</h2>
+<div class="grid">
+<div class="card">
+<strong>History</strong>
+<p>Mulunguni Secondary School was established in 2023 to provide quality secondary education and nurture responsible citizens.</p>
+</div>
+<div class="card">
+<strong>Vision</strong>
+<p>To be a centre of excellence in academics, discipline, and leadership.</p>
+</div>
+<div class="card">
+<strong>Mission</strong>
+<p>To provide holistic education through discipline, innovation, and teamwork.</p>
+</div>
+</div>
+</section>
+
+<section id="academics">
+<h2>Academic Structure</h2>
+<div class="grid">
+<div class="card"><strong>Form One</strong><br>Foundation subjects and transition support.</div>
+<div class="card"><strong>Form Two</strong><br>Academic strengthening and talent discovery.</div>
+<div class="card"><strong>Form Three</strong><br>Subject specialization and KCSE preparation.</div>
+<div class="card"><strong>Form Four</strong><br>KCSE intensive revision and career guidance.</div>
+</div>
+
+<h3>Subjects Offered</h3>
+<ul>
+<li>Mathematics, English, Kiswahili</li>
+<li>Biology, Chemistry</li>
+<li>History, Geography, CRE,IRE</li>
+<li>Agriculture,Business studies</li>
+</ul>
+</section>
+
+<section id="life">
+<h2>Student Life & Co-Curricular</h2>
+<div class="grid">
+<div class="card">Sports & Games</div>
+<div class="card">Drama & Music</div>
+<div class="card">Debate & Journalism</div>
+<div class="card">Scouts & Clubs</div>
+</div>
+</section>
+
+<section id="administration">
+<h2>Administration & Governance</h2>
+<div class="grid">
+<div class="card"><strong>Principal</strong><br>Overall school leadership</div>
+<div class="card"><strong>Deputy Principal</strong><br>Academic & discipline management</div>
+<div class="card"><strong>B.O.M</strong><br>School governance</div>
+<div class="card"><strong>P.T.A</strong><br>Parents collaboration</div>
+</div>
+</section>
+
+<section id="admissions">
+<h2>Admissions</h2>
+<p>Admissions are conducted according to Ministry of Education guidelines.</p>
+<form>
+<input type="text" placeholder="Student Full Name" required>
+<input type="number" placeholder="KCPE Index Number">
+<select>
+<option>Applying Class</option>
+<option>Grade 10</option>
+<option>Form Three</option>
+<option>Form Four</option>
+</select>
+<textarea placeholder="Parent / Guardian Message"></textarea>
+<button type="submit">Submit Application</button>
+</form>
+</section>
+
+<section id="resources">
+<h2>Resources & Downloads</h2>
+<section id="downloads">
+<h2>Downloads</h2>
+
+<ul>
+  <li>
+    📄 <a href="123.pdf" download>
+    form 2 end of term 3 results
+    </a>
+  </li>
+
+  <li>
+    📄 <a href="Fee.pdf" download>
+    Fees Structure#ffffff
+    </a>
+  </li>
+
+  <li>
+    📄 <a href="documents/School_Rules.pdf" download>
+    School Rules & Regulations
+    </a>
+  </li>
+</ul>
+</section>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<div class="grid">
+<div class="card">
+<strong>Location</strong><br>Samburu sub-county,Mulunguni along Samburu-Kinango road, Kenya
+</div>
+<div class="card">
+<strong>Phone</strong><br>0733 925564 -Chief principal Mr.Obera.
+</div>
+<div class="card">
+<strong>Email</strong><br>mulungunisecondary@gmail.com
+</div>
+<div class="card">
+<strong>Map</strong><br>Google Map integration coming soon
+</div>
+</div>
+</section>
+
+<footer>
+<div class="grid">
+<div>
+<h3>Mulunguni Secondary School</h3>
+<p>Rise • Learn • Lead</p>
+</div>
+<div>
+<h3>Quick Links</h3>
+<a href="#academics">Academics</a><br>
+<a href="#admissions">Admissions</a>
+</div>
+<div>
+<h3>Copyright</h3>
+<p>&copy; 2025 Mulunguni Secondary School</p>
+</div>
+</div>
+</footer>
+
+</body>
+</html>
